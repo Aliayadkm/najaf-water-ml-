@@ -1,8 +1,8 @@
 # An AI System for Early Detection of Microbial Contamination in Drinking Water in Najaf City, Iraq
 
-Code accompanying the paper (authors: Ali Ayad Kdhm, Samah Nouri Saeed, Fatima Mutashar Khudhair Al-Kaab, Ali Salam Ali, Riyadh Ghafel Abdul Hussein Al-Khafaji).
+authors: Ali Ayad Kdhm
 
-Paper / DOI: _add after publication_
+
 
 ## What is here
 - `water_contamination_ml.py` - full pipeline: stratified 80/20 split, train-only median imputation and scaling, Random Forest and SVM (5-fold grid search), XGBoost (Optuna, 80 trials), DNN (Keras), metrics (Accuracy, Sensitivity, Specificity, Precision, F1, AUC-ROC, MCC), McNemar test, XGBoost gain importance, and figures.
